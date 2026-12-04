@@ -2,7 +2,7 @@ import Header from './sections/Header.jsx';
 import Hero from './sections/Hero.jsx';
 import About from './sections/About.jsx';
 import Pillars from './sections/Pillars.jsx';
-import Categories from './sections/Categories.jsx';
+import Products from './sections/Products.jsx';
 import Reach from './sections/Reach.jsx';
 import Reasons from './sections/Reasons.jsx';
 import Steps from './sections/Steps.jsx';
@@ -21,7 +21,7 @@ export default function App() {
         <Hero />
         <About />
         <Pillars />
-        <Categories />
+        <Products />
         <Reach />
         <Reasons />
         <Steps />

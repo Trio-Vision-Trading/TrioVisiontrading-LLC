@@ -1,12 +1,16 @@
 // All site copy, contact details and photo choices live here.
 // Edit this file to change words, phone numbers or images without touching the layout.
 
+const whatsappNumber = '971582270206';
+const waLink = (message) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
 export const contact = {
-  phoneDisplay: '+971 52 258 3261',
-  phoneHref: 'tel:+971522583261',
-  whatsappHref:
-    'https://wa.me/971522583261?text=' +
-    encodeURIComponent('Hello Trio Vision Trading, I would like to discuss a trading opportunity.'),
+  phoneDisplay: '+971 58 227 0206',
+  phoneHref: 'tel:+971582270206',
+  whatsappHref: waLink('Hello Trio Vision Trading, I would like to discuss a trading opportunity.'),
+  whatsappRequirementHref: waLink('Hello Trio Vision Trading, I have a product requirement:'),
+  email: 'Sales@triovisiontrading.com',
+  emailHref: 'mailto:sales@triovisiontrading.com',
   location: 'United Arab Emirates',
 };
 
@@ -18,7 +22,7 @@ export const nav = [
   { href: '#about', label: 'About' },
   { href: '#trading', label: 'Trading' },
   { href: '#brands', label: 'Brands' },
-  { href: '#categories', label: 'Categories' },
+  { href: '#products', label: 'Products' },
   { href: '#reach', label: 'Retail reach' },
   { href: '#vision', label: 'Vision' },
 ];
@@ -104,19 +108,42 @@ export const pillars = [
   },
 ];
 
-export const categories = {
-  title: 'Everyday categories we trade',
+export const products = {
+  title: 'Everyday FMCG products, sourced for every channel',
   body:
-    'We focus on the products UAE households buy every week, sourced from reliable suppliers and priced for each retail channel.',
+    'We trade the products UAE households buy every week: food and grocery staples, beverages, snacks, dairy, and home and personal care. We source from reliable suppliers and price for Modern Trade, Traditional Trade and wholesale customers.',
+  prompt: 'Have a requirement? Tell us the product, quantity and channel, and we will come back to you.',
+  image: 'photo-1765850909380-2bdfc1c33422',
+  imageAlt: 'An aisle of shelves stocked with groceries',
+};
+
+// Brand names shown as text (no logos: logos need each brand owner's permission).
+// Keep only brands you can supply.
+export const brands = {
+  title: 'Brands UAE shoppers know',
+  body: 'Alongside new products, we source well-known FMCG brands found on UAE shelves.',
   items: [
-    { name: 'Rice, grains and staples', image: 'photo-1586201375761-83865001e31c', alt: 'Raw white rice grains' },
-    { name: 'Spices and condiments', image: 'photo-1596040033229-a9821ebd058d', alt: 'A selection of ground and whole spices' },
-    { name: 'Beverages', image: 'photo-1779721064963-f6d01f20f27e', alt: 'A chilled display case filled with drinks' },
-    { name: 'Snacks and biscuits', image: 'photo-1599490659213-e2b9527bd087', alt: 'Round cookies stacked together' },
-    { name: 'Dairy and chilled', image: 'photo-1550583724-b2692b85b150', alt: 'Milk being poured into a glass' },
-    { name: 'Home and personal care', image: 'photo-1759846866217-e627e4478f82', alt: 'Cleaning supplies arranged on a counter' },
+    'Almarai',
+    'Al Rawabi',
+    'Al Ain',
+    'Masafi',
+    'Al Islami',
+    'Americana',
+    'Lacnor',
+    'Puck',
+    'Nido',
+    'Maggi',
+    'Nescafé',
+    'Lipton',
+    'Tang',
+    "Lay's",
+    'Galaxy',
+    'KitKat',
+    'Dettol',
+    'Fairy',
+    'Persil',
+    'Dove',
   ],
-  note: 'Looking for a category that is not listed? Ask us. Our sourcing follows what retailers need.',
 };
 
 export const reach = {
@@ -203,7 +230,7 @@ export const vision = {
 
 export const cta = {
   title: 'Have a product for the UAE, or shelves to fill?',
-  body: 'Talk to the partners directly. We reply on WhatsApp and phone.',
+  body: 'Talk to the partners directly on WhatsApp, by phone or by email.',
   image: 'photo-1521791136064-7986c2920216',
   alt: 'Two people shaking hands',
 };

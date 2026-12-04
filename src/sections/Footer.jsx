@@ -23,6 +23,7 @@ export default function Footer() {
           <ul>
             <li><a href={contact.phoneHref}>{contact.phoneDisplay}</a></li>
             <li><a href={contact.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href={contact.emailHref}>{contact.email}</a></li>
             <li>{contact.location}</li>
           </ul>
         </div>

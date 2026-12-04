@@ -25,7 +25,7 @@ The finished site is written to `dist/`. Upload that folder to any static host (
 
 | What | File |
 | --- | --- |
-| All text, phone number, WhatsApp link, photos | `src/content.js` |
+| All text, phone, WhatsApp, email, brand names, photos | `src/content.js` |
 | Colours, fonts, spacing, layout | `src/styles.css` |
 | Logos and browser tab icon | `public/brand/` |
 | Page sections | `src/sections/` |

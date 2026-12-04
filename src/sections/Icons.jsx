@@ -47,6 +47,13 @@ export const PinIcon = (p) => (
   </svg>
 );
 
+export const MailIcon = (p) => (
+  <svg {...base} {...p} stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round">
+    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+    <path d="m3.8 6.5 8.2 6.3 8.2-6.3" />
+  </svg>
+);
+
 export function WhatsAppFloat() {
   return (
     <a className="wa-float" href={contact.whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">

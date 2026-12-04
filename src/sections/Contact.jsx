@@ -1,5 +1,5 @@
 import { cta, contact, photo } from '../content.js';
-import { WhatsAppIcon, PhoneIcon, PinIcon } from './Icons.jsx';
+import { WhatsAppIcon, PhoneIcon, PinIcon, MailIcon } from './Icons.jsx';
 
 export default function Contact() {
   return (
@@ -16,9 +16,15 @@ export default function Contact() {
               <PhoneIcon width="18" height="18" /> Call {contact.phoneDisplay}
             </a>
           </div>
-          <p className="contact-place">
-            <PinIcon width="18" height="18" /> {contact.location}
-          </p>
+          <ul className="contact-lines">
+            <li>
+              <MailIcon width="18" height="18" />
+              <a href={contact.emailHref}>{contact.email}</a>
+            </li>
+            <li>
+              <PinIcon width="18" height="18" /> {contact.location}
+            </li>
+          </ul>
         </div>
         <div className="contact-photo">
           <img src={photo(cta.image, 900, 700)} alt={cta.alt} loading="lazy" width="900" height="700" />
